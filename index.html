@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>score game</title>
+    <link rel="icon" href="./image/joystick_808439.png"> 
+    <link rel="stylesheet" href="./css/bootstrap.min.css">  <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+    
+    <nav class="container-fuild bg-info bg-gradient bg-opacity-50 p-3 m-1 " id="head">
+    
+            <img src="./image/joystick_808439.png" alt="score game"> <h1 class="text-secondary">Score game</h1>
+      
+      
+    </nav>
+    <!-- <audio src="./SaveInsta.App - 937901047210130.m4a" controls>START UP SONG</audio> -->
+    <button type="reset" class="ps-5 pe-5 py-2 btn btn-danger mt-3" id="reset">Restart</button>
+
+    <div class="container-fluid bg-gradient mt-5 h1 text-center p-2  d-flex m-1" id="result">
+       <p id="player"></p>
+       <p id="winorlose" class="ms-5"> </p>
+    </div>
+    <div class="row row-cols-md-2 w-100 p-1">
+        
+    <div class="container-fuild  " id="box">
+        <div class="row  justify-content-around justify-content-md-evenly ">
+            <p class="mt-5 h1 text-secondary">PLAYER 1</p>
+             <div id="dis1" class="rounded-4 h3 align-self-center  align-content-center" >          
+             </div>
+            <div id="score1" class="rounded-4  h1 ms-md-5">
+                00
+            </div>
+        </div>
+       
+    </div>
+     <div class="container-fuild  " id="box" disabled>
+        <div class="row  justify-content-around justify-content-md-evenly ">
+            <p class="mt-5 h1 text-secondary">PLAYER 2</p>
+             <div id="dis2" class="rounded-4 align-self-center  align-content-center h3">
+             </div>
+            <div id="score2" class="rounded-4 h1 ms-md-5">
+                00
+            </div>
+        </div>
+       
+    </div>
+    </div>
+
+
+
+
+
+
+
+
+🎮
+<br><br><br><br><br><br><br><br><br><br>
+<div class="container mt-5 bg-gradient bg-secondary text-black p-2 rounded-3 ">
+    <h1 class="text-center">
+        About Us
+    </h1>
+    <p>This is score game  <br>
+
+    This game winner reach score is "60"  <br>
+
+Every match  start for player 1</p>
+</div>
+
+
+    <script src="./js/bootstrap.min.js"></script> <!-- bootstrap 5 -->
+    <script src="./js/app.js"></script>
+</body>
+</html>
